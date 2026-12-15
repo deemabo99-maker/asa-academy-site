@@ -1,4 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://asa-academy.net/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://asa-academy.net/</loc><lastmod>2026-12-15</lastmod><priority>1.0</priority></url>
+  <url><loc>https://asa-academy.net/courses/spss/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/amos-sem/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/excel-for-researchers/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/nvivo/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/smartpls/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/mplus-lisrel/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/r-rstudio/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/stata-eviews/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/python-data-analysis/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/jasp-jamovi/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/minitab-gpower/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/maxqda-atlas-ti/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/academic-writing/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/apa-7-referencing/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/academic-databases/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/ai-in-research/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/online-questionnaire-design/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/custom-workshops/</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://asa-academy.net/courses/</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
 </urlset>

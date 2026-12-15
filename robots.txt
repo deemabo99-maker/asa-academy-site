@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://asa-academy.net/sitemap.xml
